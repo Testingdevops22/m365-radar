@@ -48,3 +48,13 @@ Leads are scored. A post has to be about Microsoft 365 (SharePoint, Intune, Powe
 - The pitch text is `PITCH` in `public/index.html`.
 - To refresh instantly, go to the Actions tab → **M365 Radar** → **Run workflow**.
 - To test locally: `node scripts/ingest.mjs && npx serve public`.
+
+## Related Microsoft 365 projects
+
+Explore the complementary tools in this engineering portfolio:
+
+- [Tenant Assessment](https://github.com/Testingdevops22/Tenant-Assessment) — read-only readiness and evidence collection.
+- [Quest ODM Automation](https://github.com/Testingdevops22/QUEST-ODM-Automation) — migration task automation and reporting.
+- [Migration PM Agent Console](https://github.com/Testingdevops22/frontend-PM-agentic-app) — simulated migration management prototype.
+- [Engineering portfolio and private project summaries](https://github.com/Testingdevops22/m365-radar/blob/main/PORTFOLIO.md).
+
